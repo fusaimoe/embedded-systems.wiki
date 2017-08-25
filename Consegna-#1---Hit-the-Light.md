@@ -1,12 +1,12 @@
 Si vuole realizzare un sistema embedded che implementa un gioco che chiamiamo hit-the-Light!
 
-### Componenti HW
+#### Componenti HW
 
 * 3 led (L1, L2, L3) verdi + 1 led bianco (Lflash)
 * 3 pulsanti tattili (T1, T2, T3), in corrispondenza dei led
 * 1 potenziometro Pot
 
-### Comportamento del gioco
+#### Comportamento del gioco
 
 Inizialmente tutti i led Li sono spenti e il led Lflash pulsa, con un certo periodo. Il punteggio del giocatore P è inizializzato a zero.
 
