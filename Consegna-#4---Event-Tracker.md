@@ -1,5 +1,3 @@
-<h2>Consegna #4 - Event Tracker</h2>
-
 Si vuole realizzare un sistema che permetta di fare il tracciamento nel tempo dei valori acquisiti con sensori e la gestione di situazioni di allarme come segue.
 
 Il sistema deve essere composto da:
