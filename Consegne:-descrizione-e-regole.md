@@ -1,4 +1,4 @@
-**E' possibile (ma non necessario) svolgere la prova pratica mediante lo svolgimento di compiti assegnati durante il corso (denominati "consegne"). **
+**E' possibile (ma non necessario) svolgere la prova pratica mediante lo svolgimento di compiti assegnati durante il corso (denominati "consegne").**
 
 * Ogni consegna consiste in un esercizio (un sistema da sviluppare) relativo ai contenuti appena visti in aula/laboratorio. 
 * La consegna deve essere svolta entro una certa data, che può variare da consegna a consegna (minimo 1 settimana). 
