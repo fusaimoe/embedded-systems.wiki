@@ -16,7 +16,7 @@ La velocità con cui si “muove” la luce è regolata dal potenziometro Pot - 
 
 L’animazione deve continuare per un certo tempo DTstop casuale, passato il quale l’animazione si ferma e il led corrispondente Lj rimane acceso per un certo DTthreashold.
 
- questo punto il giocatore deve reagire, premendo il tasto corrispondente Tj.
+A questo punto il giocatore deve reagire, premendo il tasto corrispondente Tj.
 
 Se il pulsante non è premuto entro il tempo soglia DTthreashold  oppure se viene spinto un altro pulsante diverso da Tj, il gioco termina, inviando un messaggio sulla seriale “Game over - Punteggio finale: P”, dove P è il punteggio finale.
 
