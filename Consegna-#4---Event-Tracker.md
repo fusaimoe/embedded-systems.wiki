@@ -38,6 +38,16 @@ Il sistema deve:
     <li>Il led L1 deve essere acceso ad indicare che  il sistema è in funzione. Mentre il led L2 deve lampeggiare ogni volta che avviene una comunicazione fra S1 e S2</li>
 </ul>
 
-<hr>
+
+***
 
 Per tutti gli aspetti non specificati, fare le scelte che si credono più opportune.
+
+***
+
+La consegna consiste in un file compresso zip dal nome PSE1617_COGNOME_NOME_MATRICOLA.zip contenente una cartella di nome PSE1617_COGNOME_NOME_MATRICOLA, con all’interno:
+
+* la cartella arduino, contenente folder event_tracker con all'interno i sorgenti dello sketch Arduino event_tracker
+* la cartella android, contente il progetto EventTracker
+* la cartella raspi, contente i sorgenti relativi alla parte su Raspberry Pi
+* breve descrizione dell'architettura e funzionamento del sistema
