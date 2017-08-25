@@ -1,6 +1,6 @@
 Si vuole realizzare un sistema che permetta di fare il tracciamento nel tempo dei valori acquisiti con sensori e la gestione di situazioni di allarme come segue.
 
-Il sistema deve essere composto da:
+*** Il sistema deve essere composto da:
 
 <ul>
     <li>sottosistema S1 su Raspberry Pi, che funge da centralina</li>
@@ -22,7 +22,7 @@ Il sistema deve essere composto da:
 
 I sistemi S1 e S2 sono collegati via seriale (asincrona, UART), mentre i sistemi S2 e S3 comunicano via Bluetooth.
 
-<h4>Funzionalità del sistema</h4>
+*** Funzionalità del sistema
 
 Il sistema deve:
 
